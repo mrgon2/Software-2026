@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KBO 프로야구 실시간 시청 바로가기</title>
+<style>
+  :root {
+    --navy: #0b1f3a;
+    --red: #c8102e;
+    --bg: #f5f6f8;
+    --card-bg: #ffffff;
+    --text: #1a1a1a;
+    --muted: #6b7280;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+  }
+  header {
+    background: linear-gradient(135deg, var(--navy), var(--red));
+    color: #fff;
+    padding: 48px 20px 40px;
+    text-align: center;
+  }
+  header h1 {
+    margin: 0 0 8px;
+    font-size: 28px;
+  }
+  header p {
+    margin: 0;
+    font-size: 15px;
+    opacity: 0.9;
+  }
+  main {
+    max-width: 720px;
+    margin: -20px auto 40px;
+    padding: 0 20px;
+  }
+  .card {
+    background: var(--card-bg);
+    border-radius: 14px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    padding: 20px 22px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+  }
+  .card-info h2 {
+    margin: 0 0 6px;
+    font-size: 18px;
+  }
+  .card-info p {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 999px;
+    margin-left: 8px;
+    vertical-align: middle;
+  }
+  .badge.paid { background: #fde8e8; color: var(--red); }
+  .badge.free { background: #e6f4ea; color: #1e7a34; }
+  .arrow {
+    font-size: 20px;
+    color: var(--muted);
+    flex-shrink: 0;
+  }
+  .notice {
+    background: #fff8e1;
+    border: 1px solid #ffe082;
+    border-radius: 12px;
+    padding: 16px 20px;
+    font-size: 13.5px;
+    color: #6b5300;
+    line-height: 1.6;
+    margin-top: 24px;
+  }
+  footer {
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+    padding: 20px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>⚾ KBO 프로야구 실시간 시청</h1>
+  <p>공식 중계 채널로 바로 이동할 수 있는 바로가기 모음입니다</p>
+</header>
+
+<main>
+  <a class="card" href="https://www.tving.com" target="_blank" rel="noopener noreferrer">
+    <div class="card-info">
+      <h2>TVING (티빙)<span class="badge paid">유료</span></h2>
+      <p>KBO 리그 정규시즌·포스트시즌 실시간 중계 OTT 독점 플랫폼. 전 경기 생중계 및 멀티뷰를 제공합니다.</p>
+    </div>
+    <div class="arrow">→</div>
+  </a>
+
+  <a class="card" href="https://sports.naver.com/kbaseball" target="_blank" rel="noopener noreferrer">
+    <div class="card-info">
+      <h2>네이버 스포츠 야구<span class="badge free">무료</span></h2>
+      <p>실시간 문자중계, 스코어보드, 경기 하이라이트를 무료로 확인할 수 있습니다.</p>
+    </div>
+    <div class="arrow">→</div>
+  </a>
+
+  <a class="card" href="https://www.koreabaseball.com" target="_blank" rel="noopener noreferrer">
+    <div class="card-info">
+      <h2>KBO 공식 홈페이지<span class="badge free">무료</span></h2>
+      <p>경기 일정, 순위, 기록 등 공식 정보와 중계 안내를 확인할 수 있습니다.</p>
+    </div>
+    <div class="arrow">→</div>
+  </a>
+
+  <a class="card" href="https://www.youtube.com/@KBOtv" target="_blank" rel="noopener noreferrer">
+    <div class="card-info">
+      <h2>KBO 공식 유튜브<span class="badge free">무료</span></h2>
+      <p>주요 장면 하이라이트, 명장면 다시보기 영상을 제공하는 공식 채널입니다.</p>
+    </div>
+    <div class="arrow">→</div>
+  </a>
+
+  <div class="notice">
+    ⚠️ 중계권 및 서비스 정책은 시즌마다 변경될 수 있습니다. 실시간 생중계 시청을 원하시면 각 플랫폼의 최신 구독/이용 안내를 확인해 주세요.
+  </div>
+</main>
+
+<footer>
+  본 페이지는 공식 서비스로의 연결만 제공하며, 각 콘텐츠의 저작권은 해당 서비스에 있습니다.
+</footer>
+
+</body>
+</html>
